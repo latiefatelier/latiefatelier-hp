@@ -69,3 +69,17 @@ Search Consoleにはアクセスしておらず、サイトマップ送信・検
 ## アクセス集計の準備
 
 GA4用の共通タグ、予約・LINE・SNS・地図・補助フォームのクリック計測、アクセス解析とCookieの説明ページを追加。Googleアナリティクスのアカウント作成後、測定ID G-FSP5PN85QDをサイトへ設定済み。リンク先・ボタン位置のカスタム定義と、予約クリック・LINEクリックのキーイベントを登録した。本番ホスト以外は送信しない。公開前のため収集は開始していない。詳細はANALYTICS_GUIDE.mdを参照。
+
+
+## 2026年11月29日の改修
+
+- 所有者が選んだ生成イメージをトップのヒーローに使用。実施術写真とは分離し、「イメージ」と表示。施術写真の原本・比較ペアは変更しない。
+- トップのタイトルと本文で酸性縮毛矯正を主軸にし、カラー・カットへの案内を追加。
+- color-cut.htmlに地域・相談内容・確認済み通常料金・予約方法・店舗案内を掲載。セット料金・所要時間・未確認の効果や事例は作成しない。
+- 固有のtitle、description、canonical、OGP、WebPage / Service / BreadcrumbListのJSON-LDを設定。トップ・ナビ・フッター・料金ページから内部リンク。サイトマップに追加。
+- 生成ヒーローは実施術画像のサイトマップには含めず、HairSalonの写真情報には実店舗と実施術写真を維持。
+- GA4では/color-cut.htmlを独立したページとして計測。予約・LINEクリックは既存のイベントを維持する。
+- Googleビジネスプロフィールは操作対象外。Search Consoleの登録・所有権確認・手動のインデックス登録リクエストは今回の実装に含めない。順位や検索結果への反映時期は保証しない。
+
+参照: https://developers.google.com/search/docs/essentials?hl=ja
+参照: https://developers.google.com/search/docs/appearance/structured-data/local-business?hl=ja

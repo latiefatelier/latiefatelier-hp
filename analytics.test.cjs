@@ -81,5 +81,6 @@ test('local preview can inspect event names without sending anything', () => {
 test('index and root are aggregated together; unknown paths are not passed through', () => {
   assert.equal(pagePath('/index.html'),'/'); assert.equal(pagePath('/'),'/');
   assert.equal(pagePath('/aging-hair.html'),'/aging-hair.html');
+  assert.equal(pagePath('/color-cut.html'),'/color-cut.html');
   assert.equal(pagePath('/private@example.com'),'/');
 });
