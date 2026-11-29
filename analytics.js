@@ -7,7 +7,7 @@
 
   const pages = new Set(['/', '/index.html', '/concept.html', '/staff.html', '/pricing.html',
     '/hairstyle.html', '/aging-hair.html', '/hair-treatment.html', '/bleached-hair.html',
-    '/blog.html', '/privacy.html']);
+    '/blog.html', '/privacy.html', '/color-cut.html']);
   const optOutKey = 'latief.analytics.optOut';
 
   function pagePath(pathname) {
